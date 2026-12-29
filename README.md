@@ -19,4 +19,5 @@ $\color{#FFB2D5}{\large\texttt{minor }}$ $\color{#FFA3CD}{\text{⊹ ࣪ ˖ ໒�
 </td>
   </tr>
 </table>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New+Bold&duration=4000&pause=100&color=FFB9DD&center=true&vCenter=true&width=435&lines=but+I+looked+to+the+sky+and+said;please+I%E2%80%99ve+been+on+my+knees;change+the+prophecy;don%E2%80%99t+want+money;just+someone+who+wants+my+company)](https://git.io/typing-svg)
