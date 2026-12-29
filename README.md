@@ -1,5 +1,4 @@
-<img width="630" height="344" alt="Untitled433_20261229160755" src="https://github.com/user-attachments/assets/a3317472-28cb-4098-809b-e71c78084863" />
-
+<img width="630" height="206" alt="Untitled434_20261229160917" src="https://github.com/user-attachments/assets/78b56e7b-efcb-432e-aff5-bf1b5ee5c35f" />
 
 | | |
 | :--- | :--- |
