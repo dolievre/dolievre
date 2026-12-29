@@ -20,4 +20,4 @@ $\color{#FFB2D5}{\large\texttt{minor }}$ $\color{#FFA3CD}{\text{⊹ ࣪ ˖ ໒�
   </tr>
 </table>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New+Bold&duration=4000&pause=100&color=FFB9DD&center=true&vCenter=true&width=435&lines=but+I+looked+to+the+sky+and+said;please+I%E2%80%99ve+been+on+my+knees;change+the+prophecy;don%E2%80%99t+want+money;just+someone+who+wants+my+company)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New+Bold&weight=500&size=50&duration=4000&pause=400&color=F384BE&center=true&vCenter=true&width=1280&height=100&lines=please..+I%E2%80%99ve+been+on+my+knees+.%CB%9A%E2%9D%86+.%CB%9A;change+the+prophecy..+%E1%AF%BD+%DD%81%CB%96;don%E2%80%99t+want+money..+%E2%8B%86%CB%9A%EA%A9%9C%EF%BD%A1;just...+someone+who+wants+my+company+%DD%81+%CB%96%E1%B2%98%F0%90%91%BC%E2%8B%86)](https://git.io/typing-svg)
