@@ -8,7 +8,7 @@
   <style>
     .mono {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 16px;
+      font-size: 16;
     }
     .bold {
       font-weight: bold;
