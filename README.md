@@ -6,7 +6,7 @@ $\color{#FFCBE2}{\Large\text{⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}
 
 <img width="450px" alt="Untitled430_20261229155206" src="https://github.com" />
 
-$\color{#FFCBE2}{\Large\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{nari }}}$
+$\color{#FFCBE2}{\Large\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{nari⠀ ◞}}}$
 
 $\color{#FE88BF}{\large\texttt{𓏼 teen}\Large\text{ 𓏼 }}$ $\color{#FE88BF}{\Large\text{̮ ̮}}$ $\color{#C16AB9}{\large\textbf{\texttt{she/her}}}$ 
 
