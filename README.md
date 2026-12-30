@@ -8,7 +8,7 @@ $\color{#FFCBE2}{\text{⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}$
 
 $\color{#FFCBE2}{\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{info !}}}$
 
-$\color{#FE88BF}{\large\texttt{nari }\text{◡◡}}$
+$\color{#FE88BF}{\large\texttt{nari . ambiverted}\text{◡◡}}$
 
 $\color{#C16AB9}{\large\textbf{\texttt{she/her}}}$
 
