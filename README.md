@@ -14,7 +14,6 @@ $\color{#FE88BF}{\large\texttt{𓏼 teen}\Large\text{ 𓏼 }}$ $\color{#FE88BF}{
 
 $\color{#FFB2D5}{\large\texttt{𓄲  cuds enc }\Large\text{ᥬᩤ}}$ $\color{#FFA3CD}{\Large\text{ ࣪ ໒꒱}}$
 
-$\color{#FFCBE2}{\Large\text{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 </td>
   </tr>
