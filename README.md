@@ -8,7 +8,7 @@ $\color{#FFCBE2}{\text{⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}$
 
 $\color{#FFCBE2}{\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{nari !}}}$
 
-$\color{#FE88BF}{\large\texttt{minor }\text{◡◡}}$
+$\color{#FE88BF}{\large\texttt{teen }\text{◡◡}}$
 $\color{#C16AB9}{\large\textbf{\texttt{she/her}}}$
 
 $\color{#FFB2D5}{\large\texttt{cuds enc}}$ $\color{#FFA3CD}{\text{⊹ ࣪ ˖ ໒꒱}}$
