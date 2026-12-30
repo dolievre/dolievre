@@ -1,3 +1,4 @@
+I shall remake this soon okok because it seems boring + ugleh..
 <img width="100%" alt="Untitled434_20261229160917" src="https://github.com/user-attachments/assets/b9d1ec78-d957-4c12-8588-00d186470376" />
 
 <table>
