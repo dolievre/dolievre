@@ -5,7 +5,7 @@
 
 $\color{#FFCBE2}{\Large\text{⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹}}$
 
-<img width="450px" alt="Untitled430_20261229155206" src="https://github.com/user-attachments/assets/31b78453-7f6d-47f6-81c7-698d2ecf07c7" />
+<img width="450px" alt="Untitled430_20261229155206" src="https://github.com/user-attachments/assets/980dd6bf-b818-471f-a3cc-746e54e93c3f" />
 
 $\color{#FFCBE2}{\Large\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{nari⠀ ◞}}}$
 
