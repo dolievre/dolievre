@@ -11,7 +11,7 @@ $\color{#FFCBE2}{\text{.𖥔 ݁ ˖ }}$ $\color{#87527E}{\LARGE\textbf{\texttt{na
 $\color{#FE88BF}{\large\texttt{teen 𓏼}\text{◡◡}}$
 $\color{#C16AB9}{\large\textbf{\texttt{she/her}}}$
 
-$\color{#FFB2D5}{\large\texttt{ᥬᩤ cuds enc}}$ $\color{#FFA3CD}{\text{⊹ ࣪ ˖ ໒꒱}}$
+$\color{#FFB2D5}{\large\texttt{ᥬᩤ cuds enc}}$ $\color{#FFA3CD}{\text{ ࣪ ໒꒱}}$
 
 $\color{#FFCBE2}{\text{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
