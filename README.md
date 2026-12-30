@@ -4,7 +4,7 @@
   <tr>
     <td align="center" width="900px">
 
-$\color{#FFCBE2}{\Large\text{⏔⏔⏔⏔⏔⏔⏔⏔}}$
+$\color{#FFCBE2}{\Large\text{⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔}}$
 
 <img width="450px" alt="Untitled430_20261229155206" src="https://github.com/user-attachments/assets/980dd6bf-b818-471f-a3cc-746e54e93c3f" />
 
