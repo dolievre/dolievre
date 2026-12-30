@@ -13,7 +13,7 @@ $\color{#C16AB9}{\large\textbf{\texttt{she/her}}}$
 
 $\color{#FFB2D5}{\large\texttt{cuds enc}}$ $\color{#FFA3CD}{\text{⊹ ࣪ ˖ ໒꒱}}$
 
-$\color{#FFCBE2}{\text{𓎢𓎠𓎟𓎠𓎡}}$
+$\color{#FFCBE2}{\text{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
     </td>
   </tr>
